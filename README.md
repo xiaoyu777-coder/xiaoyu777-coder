@@ -21,3 +21,5 @@ My name is xiaoyu_777, welcome to my github!
 🤔 I’m looking for help, how to devirtualize vmprotected softwares
 
 📫 If you wanna share something about Reverse Engineering or VMProtect, reach me on: heelwrc@protonmail.com
+
+Frameworks: IDA, x64dbg, Unicorn, Triton
