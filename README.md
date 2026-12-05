@@ -22,4 +22,4 @@ My name is xiaoyu_777, welcome to my github!
 
 📫 If you wanna share something about Reverse Engineering or VMProtect, reach me on: heelwrc@protonmail.com
 
-Frameworks: IDA, x64dbg, Unicorn, Triton
+Frameworks: IDA, x64dbg, Unicorn, Triton and LLVM-OPT :) just think devirt is funny
